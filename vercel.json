@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "builds": [
+    { "src": "index.html", "use": "@vercel/static" },
+    { "src": "api/bot.js", "use": "@vercel/node" }
+  ],
+  "crons": [
+    {
+      "path": "/api/bot",
+      "schedule": "0 */2 * * *"
+    }
+  ]
+}
+
